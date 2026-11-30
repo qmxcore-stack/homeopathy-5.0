@@ -1,0 +1,42 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Helvetica", Arial, sans-serif;
+  --font-serif: "Helvetica", Arial, sans-serif;
+  
+  --color-brand-cream: #FAFAF7;
+  --color-brand-green: #1A3626;
+  --color-brand-green-light: #254A34;
+  --color-brand-gold: #D4AF37;
+  --color-brand-gold-light: #E5C354;
+
+  --text-xs: 0.6rem;
+  --text-sm: 0.7rem;
+  --text-base: 0.8rem;
+  --text-lg: 0.9rem;
+  --text-xl: 1.0rem;
+  --text-2xl: 1.2rem;
+  --text-3xl: 1.5rem;
+  --text-4xl: 1.8rem;
+  --text-5xl: 2.4rem;
+  --text-6xl: 3.0rem;
+  --text-7xl: 3.6rem;
+  --text-8xl: 4.8rem;
+  --text-9xl: 6.4rem;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: var(--color-brand-cream);
+  color: black;
+}
+
+/* Force Helvetica everywhere */
+* {
+  font-family: var(--font-sans) !important;
+}
+
+/* Force black text everywhere except buttons and their children */
+*:not(button):not(button *):not(.bg-brand-gold):not(.bg-brand-green):not(.bg-\[\#143424\]):not(.bg-\[\#0F281B\]):not(.bg-\[\#25D366\]):not(.bg-\[\#25D366\] *):not(.text-brand-gold) {
+  color: black !important;
+}
